@@ -1,5 +1,5 @@
 /* يوم عبد — offline cache. Bump V when you publish a new build. */
-var V = 'habits-3';
+var V = 'habits-4';
 
 self.addEventListener('install', function (e) {
   e.waitUntil((async function () {
